@@ -1,0 +1,2 @@
+Welcome to the primemeridian wiki!
+As we're implied creation lexical-logical with embedded cononical multi-dynamic ceation subsistence theology surrenity exsistence 'survival. impiing in the mutated world precision of bridged copywright fertile creation binded to logos of creation, 'anthropology concept', surrenity from methodology of subsistence exsistence and survival. depict co-relative guidance to completion of jpurney's end 'to obtain creation hierohlyphics and graphics as collective wonders of mapping theology/adaptive human resolve intrinsic creation chaos ordinance. 
